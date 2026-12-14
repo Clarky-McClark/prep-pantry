@@ -1,4 +1,4 @@
-# Prep Pantry
+# Preppers Pantry
 
 A free web app for keeping emergency food and water in date, rotating stock, and checking that a household has 10 days of supplies.
 
